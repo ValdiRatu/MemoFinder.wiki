@@ -5,7 +5,7 @@ The main reason we went with the dynamic path is that for some cases it is impos
 
 # User studies
 ## User Study 1
-[Notes](https://github.students.cs.ubc.ca/CPSC410-2022W-T1/Project2Group2/wiki/User-Study-1)
+[Notes](https://github.com/ValdiRatu/MemoFinder/wiki/User-Study-1)
 
 During the first user studies, the main goal was to understand the usefulness of the tool and whether it actually helps users to understand whether memoization helps
 ### Summary
@@ -24,7 +24,7 @@ During the first user studies, the main goal was to understand the usefulness of
 - After the tool has finished running, we also add a comment to the line that is causing the function to require memoization
 
 ## User study 2
-[Notes](https://github.students.cs.ubc.ca/CPSC410-2022W-T1/Project2Group2/wiki/User-Study-2)
+[Notes](https://github.com/ValdiRatu/MemoFinder/wiki/User-Study-2)
 
 The 2nd user study aimed to see the usefulness of new grid view and table view
 
@@ -43,11 +43,11 @@ The 2nd user study aimed to see the usefulness of new grid view and table view
 # Implementation Overview
 The analysis happens in 3 stages:
 1. We augment Python AST to track function calls and processing time. The overhead is extremely minimal as this part only utilizes Python built-in modules
-2. Once the data is available, it is filtered and evaluated. Many things are calculated at this stage such as the memoization score. The memoization score represents how memoizing (or caching) a function call will actually improve the performance of the algorithm. [More on how this is done here](https://github.students.cs.ubc.ca/CPSC410-2022W-T1/Project2Group2/blob/main/backend/Analysis.md)
+2. Once the data is available, it is filtered and evaluated. Many things are calculated at this stage such as the memoization score. The memoization score represents how memoizing (or caching) a function call will actually improve the performance of the algorithm. [More on how this is done here](https://github.com/ValdiRatu/MemoFinder/blob/main/backend/Analysis.md)
 3. Using the evaluated data, we produce different types of graphs which should allow for a better understanding of function calls. We also insert comments to a position that we believe would be the most appropriate place to memoize the code
 
 # Final evaluation
-We found the final version of the tool to be easy to use, versatile and fast. All the views were intuitive and the extra hover over information gives extra insight. Although the tool was originally meant to be used for memoization, we were able to make it work for cases where general caching is required. (Look at [Video Service problem](https://github.students.cs.ubc.ca/CPSC410-2022W-T1/Project2Group2/wiki/User-Study-Code-Problems#video-service) as an example). Finally, because the tool introduces a very small overhead to the original code, it is extremely fast.
+We found the final version of the tool to be easy to use, versatile and fast. All the views were intuitive and the extra hover over information gives extra insight. Although the tool was originally meant to be used for memoization, we were able to make it work for cases where general caching is required. (Look at [Video Service problem](https://github.com/ValdiRatu/MemoFinder/blob/main/backend/Analysis.md) as an example). Finally, because the tool introduces a very small overhead to the original code, it is extremely fast.
 
 There are definitely some points we wish we could work on more, however, the time constraint didn't allow it. Here are some of them:
 - Our tool does not consider the case when a function changes global state. If the function does change global state, we cannot memoize it/cache as it might change the final output
